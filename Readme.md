@@ -6,7 +6,7 @@ A calm, dark frosted-glass exam countdown and study tracker built for **MIP/S1 (
 
 ## Preview
 
-[preview.png]
+<img src="https://raw.githubusercontent.com/viperdev2/brume/main/preview.png" alt="Brume" width="100%" />
 
 ## Features
 
