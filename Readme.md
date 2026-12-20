@@ -2,7 +2,7 @@
 
 A calm, dark frosted-glass exam countdown and study tracker built for **MIP/S1 (Autumn Control Session 2026/2027)**—designed to stay focused, quiet, and distraction-free across desktop, tablet, Android, and iPhone.
 
-**Live site:** https://viperdev2.github.io/brume/
+**Live site:** https://viperdev2.github.io/Brume/
 
 ## Preview
 
