@@ -1,12 +1,12 @@
 # Brume
 
+A calm, dark frosted-glass exam countdown and study tracker built for **MIP/S1 (Autumn Control Session 2026/2027)**—designed to stay focused, quiet, and distraction-free across desktop, tablet, Android, and iPhone.
+
+**Live site:** https://viperdev2.github.io/brume/
+
 ## Preview
 
 [preview.png]
-
-A calm, dark frosted-glass exam countdown and study tracker built for **MIP/S1 (Autumn Control Session 2026/2027)**—designed to stay focused, quiet, and distraction-free across desktop, tablet, Android, and iPhone.
-
-**Live site:** https://YOUR_USERNAME.github.io/brume/
 
 ## Features
 
@@ -24,4 +24,4 @@ Single-file HTML, CSS, and vanilla JavaScript with custom dark glass styling, re
 
 ---
 
-Made by **Ilyass** · [GitHub](https://github.com/YOUR_USERNAME)
+Made by **Ilyass** · [GitHub](https://github.com/viperdev2)
